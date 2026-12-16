@@ -1,15 +1,13 @@
 <div align="center">
 
-# 👋 Hi, I'm Kerelos Nakhla
-
-### Data Analyst | BI Developer
+<img src="assets/header.svg" alt="Kerelos Nakhla, Data Analyst and BI Developer" width="880">
 
 I turn raw data into **actionable insights, reliable data models, and business-focused analytics experiences.**
 
 <p>
   <a href="https://www.linkedin.com/in/kerelos-nakhla">LinkedIn</a> •
   <a href="https://github.com/Kerelos-Nakhla">GitHub</a> •
-  <a href="https://github.com/Kerelos-Nakhla/Portofolio">Portfolio</a>
+  <a href="https://kerelos-nakhla.github.io/Portfolio/">Portfolio</a>
 </p>
 
 </div>
@@ -35,7 +33,7 @@ I approach every project by starting with the business question, validating the 
   <a href="https://github.com/Kerelos-Nakhla">
     <img src="https://img.shields.io/badge/GitHub-%23121011.svg?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
   </a>
-  <a href="https://github.com/Kerelos-Nakhla/Portofolio">
+  <a href="https://kerelos-nakhla.github.io/Portfolio/">
     <img src="https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="Portfolio">
   </a>
   <a href="mailto:kerelosnakhlasaad@gmail.com">
@@ -79,9 +77,27 @@ I approach every project by starting with the business question, validating the 
 
 ---
 
-# 🚀 Projects
+# 🚀 Featured Projects
 
-My portfolio includes business intelligence and data analysis projects across sales, finance, workforce analytics, telecom, healthcare, and sports.
+Nine Power BI dashboards, each with its data model, DAX measures, source data and dashboard previews. Click a card to open the repository.
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://github.com/Kerelos-Nakhla/QNB-Dashboard"><img src="https://raw.githubusercontent.com/Kerelos-Nakhla/QNB-Dashboard/main/Dashboard%20Previews/Landing%20Page.png" alt="QNB dashboard"></a><br><b><a href="https://github.com/Kerelos-Nakhla/QNB-Dashboard">QNB</a></b> · Banking & Credit Risk<br><sub>Retail banking: customers, loans, branches and credit risk.</sub></td>
+<td width="33%" valign="top"><a href="https://github.com/Kerelos-Nakhla/Nestle-Dashboard"><img src="https://raw.githubusercontent.com/Kerelos-Nakhla/Nestle-Dashboard/main/Dashboard%20Previews/Landing%20Page.png" alt="Nestlé dashboard"></a><br><b><a href="https://github.com/Kerelos-Nakhla/Nestle-Dashboard">Nestlé</a></b> · Cookies & Chocolate Sales<br><sub>Revenue, margin, product mix and regional accounts across 699 orders.</sub></td>
+<td width="33%" valign="top"><a href="https://github.com/Kerelos-Nakhla/Carrefour-Dashboard"><img src="https://raw.githubusercontent.com/Kerelos-Nakhla/Carrefour-Dashboard/main/Dashboard%20Previews/Landing%20Page.png" alt="Carrefour dashboard"></a><br><b><a href="https://github.com/Kerelos-Nakhla/Carrefour-Dashboard">Carrefour</a></b> · E-Commerce Analytics<br><sub>Revenue, RFM customer tiers, categories and what-if simulation.</sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://github.com/Kerelos-Nakhla/Etisalat-Dashboard"><img src="https://raw.githubusercontent.com/Kerelos-Nakhla/Etisalat-Dashboard/main/Dashboard%20Previews/Landing%20Page.png" alt="Etisalat dashboard"></a><br><b><a href="https://github.com/Kerelos-Nakhla/Etisalat-Dashboard">Etisalat</a></b> · Churn & Revenue Risk<br><sub>1,869 of 7,043 subscribers churned (26.54%), with $2.86M in revenue at risk.</sub></td>
+<td width="33%" valign="top"><a href="https://github.com/Kerelos-Nakhla/Andalusia-Dashboard"><img src="https://raw.githubusercontent.com/Kerelos-Nakhla/Andalusia-Dashboard/main/Dashboard%20Previews/Landing%20Page.png" alt="Andalusia dashboard"></a><br><b><a href="https://github.com/Kerelos-Nakhla/Andalusia-Dashboard">Andalusia</a></b> · Healthcare Analytics<br><sub>Volume and revenue against target, payer mix and clinical departments.</sub></td>
+<td width="33%" valign="top"><a href="https://github.com/Kerelos-Nakhla/NOR-Dashboard"><img src="https://raw.githubusercontent.com/Kerelos-Nakhla/NOR-Dashboard/main/Dashboard%20Previews/Landing%20Page.png" alt="NŌR dashboard"></a><br><b><a href="https://github.com/Kerelos-Nakhla/NOR-Dashboard">NŌR</a></b> · Real Estate Finance<br><sub>Contracted sales, installments, collections and bank channel mix.</sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://github.com/Kerelos-Nakhla/Siemens-Dashboard"><img src="https://raw.githubusercontent.com/Kerelos-Nakhla/Siemens-Dashboard/main/Dashboard%20Previews/Landing%20Page.png" alt="Siemens dashboard"></a><br><b><a href="https://github.com/Kerelos-Nakhla/Siemens-Dashboard">Siemens</a></b> · Workforce Attrition<br><sub>Turnover drivers, compensation, overtime and retention risk, 1,470 employees.</sub></td>
+<td width="33%" valign="top"><a href="https://github.com/Kerelos-Nakhla/Sysco-Dashboard"><img src="https://raw.githubusercontent.com/Kerelos-Nakhla/Sysco-Dashboard/main/Dashboard%20Previews/Landing%20Page.png" alt="Sysco dashboard"></a><br><b><a href="https://github.com/Kerelos-Nakhla/Sysco-Dashboard">Sysco</a></b> · Sales & Operations<br><sub>Sales, categories, fulfilment, freight and supplier performance.</sub></td>
+<td width="33%" valign="top"><a href="https://github.com/Kerelos-Nakhla/World-Cup-2026-Dashboard"><img src="https://raw.githubusercontent.com/Kerelos-Nakhla/World-Cup-2026-Dashboard/main/Dashboard%20Previews/Landing%20Page.png" alt="World Cup 2026 dashboard"></a><br><b><a href="https://github.com/Kerelos-Nakhla/World-Cup-2026-Dashboard">World Cup 2026</a></b> · Tournament Analytics<br><sub>Matches, goals, discipline, referees and stadium capacity.</sub></td>
+</tr>
+</table>
 
 ### 📊 PULSE Analytics — Business Performance Intelligence
 
@@ -89,49 +105,7 @@ A Power BI analytics project built around structured business data, dimensional 
 
 **Focus:** Business Intelligence • KPI Analysis • Data Modeling • Power BI
 
-### 🍪 Cookies & Chocolate — Sales Performance Analytics
-
-Sales analytics focused on revenue, profitability, product contribution, geographic performance, and business KPIs using Power Query, DAX, and a star schema.
-
-**Focus:** Sales Analytics • Financial KPIs • Product Performance • Geographic Analysis
-
-### ⚽ The Road To Glory — FIFA World Cup 2026 Data Experience
-
-An interactive football data experience combining Python, Beautiful Soup, pandas, Power BI, DAX, Power Query, and HTML/CSS to transform tournament data into an analytical storytelling experience.
-
-**Focus:** Web Scraping • Data Cleaning • Sports Analytics • Galaxy Schema • Data Storytelling
-
-### 👥 HR Attrition — Workforce Risk Intelligence
-
-A workforce analytics solution examining attrition drivers, demographics, career factors, compensation, and workforce risk through interactive Power BI analysis.
-
-**Focus:** HR Analytics • Attrition Drivers • Workforce Segmentation • Star Schema
-
-### 🏥 Andalusia — Healthcare Analytics
-
-A healthcare analytics project designed to turn operational and performance data into useful insights through data modeling, KPI analysis, and dashboard storytelling.
-
-**Focus:** Healthcare Analytics • Performance Monitoring • KPI Analysis • Galaxy Schema
-
-### 💰 NŌR — Financial Analytics
-
-A financial analysis dashboard covering portfolio and project performance, receivables, installments, and bank/cash analysis.
-
-**Focus:** Financial Analytics • Receivables • Installments • Cash Flow • Galaxy Schema
-
-### 📡 Etisalat — Telecom Customer Churn & Revenue Risk
-
-A Power BI analysis of customer churn, services, payment methods, customer segments, and revenue risk. The project identified **$2.86M in revenue at risk** and a **26.54% churn rate** across 1,869 churned customers.
-
-**Focus:** Churn Analytics • Customer Segmentation • Revenue Risk • Star Schema
-
-### 🛒 Sysco — Sales & Operational Analytics
-
-A business intelligence project analyzing sales, products, categories, customers, employees, and suppliers through a snowflake data model.
-
-**Focus:** Sales Analytics • Product Analysis • Customer Analysis • Snowflake Schema
-
-**Explore the full collection:** [GitHub Repositories](https://github.com/Kerelos-Nakhla?tab=repositories) • [Portfolio Repository](https://github.com/Kerelos-Nakhla/Portofolio)
+**More:** [All repositories](https://github.com/Kerelos-Nakhla?tab=repositories) • [Portfolio site](https://kerelos-nakhla.github.io/Portfolio/)
 
 ---
 
